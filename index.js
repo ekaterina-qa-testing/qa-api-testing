@@ -4,8 +4,6 @@ const mysql = require('mysql2');
 const app = express();
 const db = mysql.createConnection({
     host: 'localhost',
-    user: 'root',
-    password: '763mokDDm721loki',
     database: 'qa_api'
 });
 
